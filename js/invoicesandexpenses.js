@@ -390,7 +390,7 @@ document.addEventListener("DOMContentLoaded", function() {
             }
         }*/
     }
-
+    export function getCustomerSettings(){return customerSettings;}
     // NEW FUNCTION: Reads an uploaded data file stream, maps structural data sets, and targets live rendering sweeps
     function importTableFromFile(event, bypassValidation = false) {
         console.log("Importing file..." + (event.target.files[0] ? event.target.files[0].name : ""));

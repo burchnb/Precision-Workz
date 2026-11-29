@@ -97,6 +97,7 @@ function captureImage() {
 }
 
     async function runGemini(file){
+      const customerSettings = exp.getCustomerSettings();
               const cameraContainer = document.getElementById("camera-container");
      const captureButton = document.getElementById("capture-btn");
         const apiKey = sessionStorage.getItem("apiKey");
